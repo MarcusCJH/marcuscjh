@@ -41,9 +41,9 @@
 **HashiCorp** &nbsp; ![HashiCorp: Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform_Associate-7B42BC?style=flat-square&logoColor=white&logo=terraform)  
 **Databricks** &nbsp; ![Databricks: Data Engineer Associate](https://img.shields.io/badge/Databricks-Data_Engineer_Associate-FF3621?style=flat-square&logoColor=white&logo=databricks)  
 **Scrum Alliance** &nbsp; ![Scrum Alliance: CSPO®](https://img.shields.io/badge/Scrum_Alliance-CSPO%C2%AE-009FDA?style=flat-square&logoColor=white) ![Scrum Alliance: CSM®](https://img.shields.io/badge/Scrum_Alliance-CSM%C2%AE-009FDA?style=flat-square&logoColor=white)  
-**Alibaba Cloud** &nbsp; ![Alibaba Cloud: Professional - Cloud Computing](https://img.shields.io/badge/Alibaba_Cloud-Professional_--_Cloud_Computing-FF6A00?style=flat-square&logoColor=white&logo=alibabacloud) ![Alibaba Cloud: Associate - Cloud Computing](https://img.shields.io/badge/Alibaba_Cloud-Associate_--_Cloud_Computing-FF6A00?style=flat-square&logoColor=white&logo=alibabacloud)  
-**Axelos** &nbsp; ![Axelos: ITIL® Foundation](https://img.shields.io/badge/Axelos-ITIL%C2%AE_Foundation-6E1C7A?style=flat-square&logoColor=white)  
-**Pegasystems** &nbsp; ![Pega: CSA](https://img.shields.io/badge/Pega-CSA-FF0000?style=flat-square&logoColor=white)
+**Alibaba Cloud** &nbsp; ![Alibaba Cloud: ACP Cloud Computing](https://img.shields.io/badge/Alibaba_Cloud-ACP_Cloud_Computing-FF6A00?style=flat-square&logoColor=white&logo=alibabacloud) ![Alibaba Cloud: ACA Cloud Computing](https://img.shields.io/badge/Alibaba_Cloud-ACA_Cloud_Computing-FF6A00?style=flat-square&logoColor=white&logo=alibabacloud)  
+**AXELOS** &nbsp; ![AXELOS: ITIL® 4 Foundation](https://img.shields.io/badge/AXELOS-ITIL%C2%AE_4_Foundation-6E1C7A?style=flat-square&logoColor=white)  
+**Pegasystems** &nbsp; ![Pega: PCSA](https://img.shields.io/badge/Pega-PCSA-FF0000?style=flat-square&logoColor=white)
 
 ---
 
