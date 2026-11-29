@@ -51,12 +51,12 @@
 
 | Project | Stack | Links |
 |---------|-------|-------|
-| **[SplitLeh](https://marcuscjh.com/splitleh/)** | `TypeScript · Vite · PWA · OCR` | [🌐 Try it Live](https://marcuscjh.com/splitleh/)&nbsp;&nbsp;[📝 Read Development Story](https://medium.com/@marcuscjh/i-built-a-receipt-splitter-because-i-was-too-lazy-to-do-the-math-myself-159677f6b566)&nbsp;&nbsp;[💻 View Source Code](https://github.com/MarcusCJH/splitleh) |
+| **[SplitLeh](https://marcuscjh.com/splitleh/)** | `TypeScript · Vite · PWA · OCR` | [🌐 Try it Live](https://marcuscjh.com/splitleh/)&nbsp;&nbsp;[📝 Read the write-up](/blog/receipt-splitter/)&nbsp;&nbsp;[💻 View Source Code](https://github.com/MarcusCJH/splitleh) |
 | **[SG Invoice](https://marcuscjh.com/invoice-app/)** | `TypeScript · Vite · HTML · CSS` | [🌐 Try it Live](https://marcuscjh.com/invoice-app/)&nbsp;&nbsp;[💻 View Source Code](https://github.com/MarcusCJH/invoice-app) |
-| **[BouncerBot](https://medium.com/@marcuscjh/i-built-bouncerbot-without-knowing-what-email-validation-even-was-2200cf603aca)** | `FastAPI · Next.js · TypeScript · Ollama` | [📝 Read Development Story](https://medium.com/@marcuscjh/i-built-bouncerbot-without-knowing-what-email-validation-even-was-2200cf603aca) |
+| **[BouncerBot](/blog/bouncerbot-email-validation/)** | `FastAPI · Next.js · TypeScript · Ollama` | [📝 Read the write-up](/blog/bouncerbot-email-validation/) |
 | **[WiFi QR Generator](https://marcuscjh.github.io/wifi-qr/)** | `HTML · CSS · JavaScript` | [🌐 Try it Live](https://marcuscjh.github.io/wifi-qr/)&nbsp;&nbsp;[💻 View Source Code](https://github.com/MarcusCJH/wifi-qr) |
-| **[Amazon Connect Incident Response](https://marcuscjh.medium.com/leveraging-amazon-connect-for-real-time-incident-response-calls-bd3c43440662)** | `Python · AWS · DynamoDB` | [📝 Read Development Story](https://marcuscjh.medium.com/leveraging-amazon-connect-for-real-time-incident-response-calls-bd3c43440662) |
-| **[Endless Jumper](https://marcuscjh.medium.com/built-a-game-in-2-hours-with-amazon-q-d02c1da6dd53)** | `Python · Amazon Q` | [📝 Read Development Story](https://marcuscjh.medium.com/built-a-game-in-2-hours-with-amazon-q-d02c1da6dd53)&nbsp;&nbsp;[💻 View Source Code](https://github.com/MarcusCJH/amazon-q-pygame) |
+| **[Amazon Connect Incident Response](/blog/amazon-connect-incident-response/)** | `Python · AWS · DynamoDB` | [📝 Read the write-up](/blog/amazon-connect-incident-response/) |
+| **[Endless Jumper](/blog/building-a-game-with-amazon-q/)** | `Python · Amazon Q` | [📝 Read the write-up](/blog/building-a-game-with-amazon-q/)&nbsp;&nbsp;[💻 View Source Code](https://github.com/MarcusCJH/amazon-q-pygame) |
 
 <div align="right"><a href="https://marcuscjh.com">View all projects →</a></div>
 
