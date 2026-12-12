@@ -2,7 +2,7 @@
 
 # Marcus Chan
 
-### Lead Full Stack Engineer & Cloud Architect · Singapore
+### Lead Software Engineer & Cloud Architect · Singapore
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white&logo=linkedin-white)](https://www.linkedin.com/in/marcuschanjh)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logoColor=white&logo=github)](https://github.com/MarcusCJH)
@@ -18,9 +18,9 @@
 
 ## About Me
 
-> Lead Full Stack Engineer and Cloud Architect with 8+ years delivering scalable, cloud-native solutions across financial services, public sector, healthcare, and aviation. I lead engineering teams, set technical direction, and turn complex business requirements into production-ready systems. Certified across AWS, Alibaba Cloud, Google Cloud, data engineering, and infrastructure automation, with hands-on experience in serverless architecture, DevOps, and enterprise application development.
+> Lead Software Engineer and Cloud Architect with 8+ years delivering scalable, cloud-native solutions across financial services, public sector, healthcare, and aviation. I lead engineering teams, set technical direction, and turn complex business requirements into production-ready systems. Certified across AWS, Alibaba Cloud, Google Cloud, data engineering, and infrastructure automation, with hands-on experience in serverless architecture, DevOps, and enterprise application development.
 >
-> **Currently:** Lead Full Stack Engineer & Cloud Architect @ Accenture
+> **Currently:** Lead Software Engineer & Cloud Architect @ Accenture
 
 ---
 
