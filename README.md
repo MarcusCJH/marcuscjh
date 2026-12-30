@@ -37,7 +37,7 @@
 
 ---
 
-## Certifications · 13
+## Certifications · 14
 
 **Anthropic** &nbsp; ![Anthropic: Associate: Foundations](https://img.shields.io/badge/Anthropic-Associate:_Foundations-D97757?style=flat-square&logoColor=white&logo=claude)  
 **Amazon Web Services** &nbsp; ![AWS: Developer – Associate](https://custom-icon-badges.demolab.com/badge/AWS-Developer_--_Associate-FF9900?style=flat-square&logoColor=white&logo=aws) ![AWS: AI Practitioner](https://custom-icon-badges.demolab.com/badge/AWS-AI_Practitioner-FF9900?style=flat-square&logoColor=white&logo=aws) ![AWS: Cloud Practitioner](https://custom-icon-badges.demolab.com/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logoColor=white&logo=aws)  
@@ -47,7 +47,8 @@
 **Scrum Alliance** &nbsp; ![Scrum Alliance: CSPO®](https://img.shields.io/badge/Scrum_Alliance-CSPO%C2%AE-009FDA?style=flat-square&logoColor=white&logo=scrumalliance) ![Scrum Alliance: CSM®](https://img.shields.io/badge/Scrum_Alliance-CSM%C2%AE-009FDA?style=flat-square&logoColor=white&logo=scrumalliance)  
 **Alibaba Cloud** &nbsp; ![Alibaba Cloud: ACP Cloud Computing](https://img.shields.io/badge/Alibaba_Cloud-ACP_Cloud_Computing-FF6A00?style=flat-square&logoColor=white&logo=alibabacloud) ![Alibaba Cloud: ACA Cloud Computing](https://img.shields.io/badge/Alibaba_Cloud-ACA_Cloud_Computing-FF6A00?style=flat-square&logoColor=white&logo=alibabacloud)  
 **AXELOS** &nbsp; ![AXELOS: ITIL® 4 Foundation](https://img.shields.io/badge/AXELOS-ITIL%C2%AE_4_Foundation-6E1C7A?style=flat-square&logoColor=white)  
-**Pegasystems** &nbsp; ![Pega: PCSA](https://img.shields.io/badge/Pega-PCSA-FF0000?style=flat-square&logoColor=white)
+**Pegasystems** &nbsp; ![Pega: PCSA](https://img.shields.io/badge/Pega-PCSA-FF0000?style=flat-square&logoColor=white)  
+**NVIDIA** &nbsp; ![NVIDIA: NVIDIA-Certified](https://img.shields.io/badge/NVIDIA-NVIDIA--Certified-555555?style=flat-square&logoColor=white)
 
 ---
 
